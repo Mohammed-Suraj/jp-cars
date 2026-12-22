@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#141416"/>
+  <rect x="24" y="24" width="752" height="452" rx="16" stroke="#27272A" stroke-width="2"/>
+  <path d="M210 305L255 235C267 216 288 205 310 205H490C512 205 533 216 545 235L590 305H615C626 305 635 314 635 325V350C635 358 628 365 620 365H585C585 384 569 400 550 400C531 400 515 384 515 365H285C285 384 269 400 250 400C231 400 215 384 215 365H180C172 365 165 358 165 350V325C165 314 174 305 185 305H210Z" stroke="#52525B" stroke-width="4"/>
+  <circle cx="250" cy="365" r="22" fill="#0A0A0B" stroke="#D61F2C" stroke-width="4"/>
+  <circle cx="550" cy="365" r="22" fill="#0A0A0B" stroke="#D61F2C" stroke-width="4"/>
+  <text x="400" y="135" text-anchor="middle" fill="#A1A1AA" font-family="sans-serif" font-size="20" font-weight="600">SRI JP CARS KOVAI</text>
+  <text x="400" y="165" text-anchor="middle" fill="#71717A" font-family="sans-serif" font-size="14">Showroom photo coming soon</text>
+</svg>
